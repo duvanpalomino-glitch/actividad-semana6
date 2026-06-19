@@ -1,0 +1,8 @@
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+Como podemos ver el servidor nos arroja este mensaje json con: estado, nombre y mensaje
+despues de poner el mensaje json sugerido de la tarea.
